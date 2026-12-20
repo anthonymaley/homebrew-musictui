@@ -1,16 +1,15 @@
 class Musictui < Formula
   desc "Apple Music TUI + CLI: multi-room AirPlay, radio, library, venue EQ"
   homepage "https://musictui.com"
-  url "https://github.com/anthonymaley/MusicTUI/archive/refs/tags/v3.29.0.tar.gz"
-  sha256 "33e0a1d28c5693043e5e862e127fff3f9416c6083a6b3edbc9f123c9bb29d862"
+  url "https://github.com/anthonymaley/MusicTUI/archive/refs/tags/v3.30.0.tar.gz"
+  sha256 "36915ccdb68fc0cc4c650d3686c34fc2b2506bbe4dc7b4bacbe380dfcf24843e"
   license "MIT"
   head "https://github.com/anthonymaley/MusicTUI.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/anthonymaley/MusicTUI/releases/download/v3.29.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "b40d46e5bab07ed5392ce54f1fc9d1c588de21e3ea2f84b9c13ccbf003aa0b87"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "ea57fcbe7e0cc78807344f17ac872546c9b53b83599101fd1179e5768df77698"
-    sha256 cellar: :any_skip_relocation, sequoia:       "046a4856bc4c8be55bb3687cabf14bf7b2c8829b1d537b2a581e3d2358bbd137"
+    root_url "https://github.com/anthonymaley/MusicTUI/releases/download/v3.30.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "93f032c5b85ba922cfbff3ef49c9fc472cf18afbb04b5de3799bd55060f7a77c"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "9a2420854877a1a6ede6b9d39478225a143bfa3c8bb476403b642e290861ed6a"
   end
 
   depends_on "chafa"
@@ -37,6 +36,6 @@ class Musictui < Formula
   end
 
   test do
-    assert_match "3.29.0", shell_output("#{bin}/music --version")
+    assert_match "3.30.0", shell_output("#{bin}/music --version")
   end
 end
