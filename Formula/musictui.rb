@@ -1,15 +1,15 @@
 class Musictui < Formula
   desc "Apple Music TUI + CLI: multi-room AirPlay, radio, library, venue EQ"
   homepage "https://musictui.com"
-  url "https://github.com/anthonymaley/MusicTUI/archive/refs/tags/v3.30.0.tar.gz"
-  sha256 "36915ccdb68fc0cc4c650d3686c34fc2b2506bbe4dc7b4bacbe380dfcf24843e"
+  url "https://github.com/anthonymaley/MusicTUI/archive/refs/tags/v3.31.0.tar.gz"
+  sha256 "ada3e80b349a1d865f9ef5efd2b90cc6324e38827908668f2b76d0abbd4da124"
   license "MIT"
   head "https://github.com/anthonymaley/MusicTUI.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/anthonymaley/MusicTUI/releases/download/v3.30.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "93f032c5b85ba922cfbff3ef49c9fc472cf18afbb04b5de3799bd55060f7a77c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "9a2420854877a1a6ede6b9d39478225a143bfa3c8bb476403b642e290861ed6a"
+    root_url "https://github.com/anthonymaley/MusicTUI/releases/download/v3.31.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "d007cba6af53aaa0fd727efc0ee5c62adea0a87ed532843cf3096cfdc9775121"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "f9e442957acb7a639a7a625e1fa39b9a6f6b63ef0a06ce6b5e2f8dfc75c60795"
   end
 
   depends_on "chafa"
@@ -36,6 +36,6 @@ class Musictui < Formula
   end
 
   test do
-    assert_match "3.30.0", shell_output("#{bin}/music --version")
+    assert_match "3.31.0", shell_output("#{bin}/music --version")
   end
 end
